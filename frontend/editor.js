@@ -870,7 +870,7 @@ function openTrackMenu(t, anchor, isRefStem, song) {
   items.push({ icon: '⤓', label: 'Esporta', run: () => openExport(t) });
   items.push({ sep: true });
   items.push({ icon: '🗑', label: 'Elimina', danger: true, run: () => deleteTrack(t) });
-  menu.innerHTML = `<div class="menu-title">${esc(trackTitle(t))}</div>` + items.map((it, i) => it.sep
+  menu.innerHTML = items.map((it, i) => it.sep
     ? '<div class="menu-sep"></div>'
     : `<button class="menu-item ${it.danger ? 'danger' : ''}" data-i="${i}" ${it.disabled ? 'disabled' : ''}><span class="mi">${it.icon}</span>${esc(it.label)}</button>`).join('');
   menu.querySelectorAll('[data-i]').forEach((b) => b.addEventListener('click', () => {
