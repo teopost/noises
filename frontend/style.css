@@ -785,7 +785,8 @@ body.drawer-open .drawer-scrim { opacity: 1; pointer-events: auto; }
 
 /* menu ⋯ delle tracce */
 .split-badge { font-size: 11px; color: var(--accent-2); white-space: nowrap; }
-.track-menu { min-width: 220px; }
+/* più alto degli altri menu: con il 60% le ultime voci (Esporta, Elimina) restavano fuori e bisognava scorrere */
+.track-menu { min-width: 220px; max-height: 85vh; }
 .track-menu .menu-item { gap: 10px; font-size: 13px; }
 .track-menu .menu-item:disabled { opacity: .45; cursor: default; }
 .track-menu .menu-item.danger:hover { color: var(--danger); }
